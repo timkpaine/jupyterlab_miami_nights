@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier
-_commit: 02f55bd
+_commit: 7fe7299
 _src_path: https://github.com/python-project-templates/base.git
 add_docs: false
 add_extension: jupyter
