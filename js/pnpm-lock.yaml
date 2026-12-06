@@ -25,19 +25,19 @@ importers:
         version: 2.18.2
     devDependencies:
       '@babel/cli':
-        specifier: ^8.1.0
+        specifier: ^8.0.6
         version: 8.1.0(@babel/core@8.1.3)
       '@babel/core':
-        specifier: ^8.1.3
+        specifier: ^8.0.9
         version: 8.1.3
       '@babel/preset-env':
         specifier: ^8.0.7
         version: 8.0.7(@babel/core@8.1.3)
       '@jupyter/builder':
-        specifier: ^1.3.0
+        specifier: ^1.2.3
         version: 1.3.0(webpack@5.76.1)
       '@jupyterlab/core-meta':
-        specifier: ^4.6.6
+        specifier: ^4.6.4
         version: 4.6.6
       babel-jest:
         specifier: ^30.5.2
@@ -73,7 +73,7 @@ importers:
         specifier: ^1.95.0
         version: 1.95.0
       rimraf:
-        specifier: ^6.1.4
+        specifier: ^6.1.3
         version: 6.1.4
       style-loader:
         specifier: ^4.0.0
